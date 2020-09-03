@@ -76,7 +76,7 @@ Response: 200
 
 Body request: `{'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
 
-Response: 200
+Response: 201
 
 >`{'id': int, 'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
 
