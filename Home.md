@@ -47,81 +47,38 @@ Response:
 
 **GET** /myda_data_layer/search/
 
-Body request: `{
- 'context': {
-              'comune': string,
-              'comune.original': string,
-              'checkin': string,
-              'checkin.original': string,
-              'subject': string,
-              'subject.original': string,
-              'class_to': string,
-              'class_to.original': string,
-              'stop': string,
-              'stop.original': string,
-              'comune_from': string,
-              'comune_from.original': string,
-              'comune_to': string,
-              'comune_to.original': string,
-              'class_from': string,
-              'class_from.original': string,
-              'region': string,
-              'region.original': string,
-              'poi_activity_from': string,
-              'poi_activity_from.original': string,
-              'poi_activity_to': string,
-              'poi_activity_to.original': string,
-              'path_number': string,
-              'path_number.original': string,
-              'information': string,
-              'information.original': string,
-              'shop_enum': string,
-              'shop_enum.original': string,
-              'order': string,
-              'order.original': string,
-              'path_difficulty': string,
-              'path_difficulty.original': string,
-              'info_equipment': string,
-              'info_equipment.original': string,
-              'type_period': string,
-              'type_period.original': string,
-              'ordinal': int,
-              'ordinal.original': int,
-              'type': string,
-              'type.original': string
-            },
-  'request_parameters': {
-                          'ordinal': int,
-                          'type': string,
-                          'intentName': string
-                        }
-}`
+GET parameters:
+* subject
+* checkin
+* city
+* comune_from
+* comune_to
+* class_to
+* class_from
+* region
+* poi_activity_from
+* poi_activity_to
+* path_number
+* information
+* shop_enum
+* order
+* path_difficulty
+* info_equipment
+* time_period
+* type
+* ordinal
 
 Response: 200
 
-> `{"fulfillmentMessages": [{"text": {"text": ["Search is saved successfully!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["The search is already saved!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["No search found to save!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+> Array of `{'id': int, 'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
 
 **POST** /myda_data_layer/search/
 
-Body request:
-
-`{'type': string, 'ordinal': int, 'Info': string, 'number': int, 'Class': string, 'DifficultyActivityPath': string, 'ShopEnum': string, 'intentName': string}`
+Body request: `{'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
 
 Response: 200
 
->`{"fulfillmentMessages": [{"text": {"text": ["The search is successfully deleted!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["The result is successfully deleted!"]}}]}` 
-
-> `{"fulfillmentMessages": [{"text": {"text": ["Search table is empty"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result table is empty"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["Search not found!"]}}]}` or `{"fulfillmentMessages": [{"text": {"text": ["Result not found!"]}}]}`
-
-> `{"fulfillmentMessages": [{"text": {"text": ["ERROR: Something was wrong!"]}}]}`
+>`{'id': int, 'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
 
 **DELETE** /myda_data_layer/search/{id}/
 
