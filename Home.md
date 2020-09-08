@@ -21,8 +21,28 @@ GET parameters:
 
 Response: 200
 
-> Array of: `{ 'id': int, 'name': string, 'accomodation_type': string, 'start_hour': string, 'end_hour': string, 'lat_1': float, 'long_1': float, 'lat_2': float, 'long_2': float, 'path_to': string, 'path_from': string, 'time': float, 'path_length': float, 'path_difficulty': string, 'shop_enum': string, 'type': string, 'address': int
-}`
+> Array of: 
+```json
+{ 
+  "id": int, 
+  "name": string, 
+  "accomodation_type": string, 
+  "start_hour": string, 
+  "end_hour": string, 
+  "lat_1": float, 
+  "long_1": float, 
+  "lat_2": float, 
+  "long_2": float,
+  "path_to": string, 
+  "path_from": string, 
+  "time": float, 
+  "path_length": float, 
+  "path_difficulty": string, 
+  "shop_enum": string, 
+  "type": string, 
+  "address": int
+}
+```
 
 **POST** /myda_data_layer/result/
 
