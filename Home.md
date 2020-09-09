@@ -3,149 +3,292 @@
 **GET** /myda_data_layer/result/
 
 GET parameters:
-* name
-* accomodation_type
-* start_hour
-* end_hour
-* lat_1
-* long_1
-* lat_2
-* long_2
-* path_to
-* path_from
-* time
-* path_length
-* path_difficulty
-* shop_enum
-* type
 
-Response: 200
+```json
+{
+  "name": "",
+  "accomodation_type": "",
+  "start_hour": "",
+  "end_hour": "",
+  "lat_1": 0.0,
+  "long_1": 0.0,
+  "lat_2": 0.0,
+  "long_2": 0.0,
+  "path_to": "", 
+  "path_from": "", 
+  "time": 0.0, 
+  "path_length": 0.0,
+  "path_difficulty": "",  
+  "shop_enum": "", 
+  "type": "",
+  "user_id": "",  
+}
 
-> Array of: 
+
+Response: **200**
+
+Array of: 
+
 ```json
 { 
-  "id": int, 
-  "name": string, 
-  "accomodation_type": string, 
-  "start_hour": string, 
-  "end_hour": string, 
-  "lat_1": float, 
-  "long_1": float, 
-  "lat_2": float, 
-  "long_2": float,
-  "path_to": string, 
-  "path_from": string, 
-  "time": float, 
-  "path_length": float, 
-  "path_difficulty": string, 
-  "shop_enum": string, 
-  "type": string, 
-  "address": int
+  "id": 0, 
+  "name": "", 
+  "accomodation_type":"", 
+  "start_hour": "", 
+  "end_hour": "", 
+  "lat_1": 0.0, 
+  "long_1": 0.0, 
+  "lat_2": 0.0, 
+  "long_2": 0.0,
+  "path_to": "", 
+  "path_from": "", 
+  "time": 0.0, 
+  "path_length": 0.0, 
+  "path_difficulty": "", 
+  "shop_enum": "", 
+  "type": "", 
+  "user_id", "",
+  "address": 0
 }
 ```
 
 **POST** /myda_data_layer/result/
 
-Body request: `{ 'name': string, 'accomodation_type': string, 'start_hour': string, 'end_hour': string, 'lat_1': float, 'long_1': float, 'lat_2': float, 'long_2': float, 'path_to': string, 'path_from': string, 'time': float, 'path_length': float, 'path_difficulty': string, 'shop_enum': string, 'type': string, 'address': int
-}`
+Body request: 
 
-Response: 201
+```json
+{ 
+  "name": "", 
+  "accomodation_type": "", 
+  "start_hour": "", 
+  "end_hour": "", 
+  "lat_1": 0.0, 
+  "long_1": 0.0, 
+  "lat_2": 0.0, 
+  "long_2": 0.0, 
+  "path_to": "", 
+  "path_from": "", 
+  "time": 0.0, 
+  "path_length": 0.0, 
+  "path_difficulty": "", 
+  "shop_enum": "", 
+  "type": "", 
+  "user_id": "",
+  "address": 0
+}
+```
 
-> `{ 'name' : string, 'accomodation_type': string, 'start_hour': string, 'end_hour': string, 'lat_1': float, 'long_1': float, 'lat_2': float, 'long_2': float, 'path_to': string, 'path_from': string, 'time': float, 'path_length': float, 'path_difficulty': string, 'shop_enum': string, 'type': string, 'address': int
-}`
+Response: **201**
+
+```json
+{ 
+  "name": "", 
+  "accomodation_type": "", 
+  "start_hour": "", 
+  "end_hour": "", 
+  "lat_1": 0.0, 
+  "long_1": 0.0, 
+  "lat_2": 0.0, 
+  "long_2": 0.0, 
+  "path_to": "", 
+  "path_from": "", 
+  "time": 0.0, 
+  "path_length": 0.0, 
+  "path_difficulty": "", 
+  "shop_enum": "", 
+  "type": "", 
+  "user_id": "",
+  "address": 0
+}
+```
 
 **DELETE** /myda_data_layer/result/{id}/
 
-Response:
+Response: **204**
 
-> 204 
+Response: **404**
 
-> 404 `{
+```json
+{
   "detail": "Not found."
-}`
+}
+```
 
 
 **GET** /myda_data_layer/search/
 
 GET parameters:
-* subject
-* checkin
-* city
-* comune_from
-* comune_to
-* class_to
-* class_from
-* region
-* poi_activity_from
-* poi_activity_to
-* path_number
-* information
-* shop_enum
-* order
-* path_difficulty
-* info_equipment
-* time_period
-* type
-* ordinal
 
-Response: 200
+```json
+{
+  "subject": "", 
+  "checkin": "", 
+  "city": "", 
+  "region": "", 
+  "poi_activity_from": "", 
+  "poi_activity_to": "", 
+  "path_number": "", 
+  "information": "", 
+  "shop_enum": "", 
+  "path_difficulty": "", 
+  "info_equipment": "", 
+  "type": "",
+  "user_id": ""
+}
+```
 
-> Array of `{'id': int, 'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
+Response: **200**
+
+Array of:
+
+```json
+{
+  "id": 0
+  "subject": "", 
+  "checkin": "", 
+  "city": "", 
+  "region": "", 
+  "poi_activity_from": "", 
+  "poi_activity_to": "", 
+  "path_number": "", 
+  "information": "", 
+  "shop_enum": "", 
+  "path_difficulty": "", 
+  "info_equipment": "", 
+  "type": "",
+  "user_id": ""
+}
+```
 
 **POST** /myda_data_layer/search/
 
-Body request: `{'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
+Body request: 
+
+```json
+{
+  "subject": "", 
+  "checkin": "", 
+  "city": "", 
+  "region": "", 
+  "poi_activity_from": "", 
+  "poi_activity_to": "", 
+  "path_number": "", 
+  "information": "", 
+  "shop_enum": "", 
+  "path_difficulty": "", 
+  "info_equipment": "", 
+  "type": "",
+  "user_id": ""
+}
+```
 
 Response: 201
 
->`{'id': int, 'subject': string, 'checkin': string, 'city': string, 'comune_from': string, 'comune_to': string, 'class_to': string, 'class_from': string, 'region': string, 'poi_activity_from': string, 'poi_activity_to': string, 'path_number': string, 'information': string, 'shop_enum': string, 'order': string, 'path_difficulty': string, 'info_equipment': string, 'time_period': string, 'type': 'search', 'ordinal': string}`
+```json
+{
+  "id": 0,
+  "subject": "", 
+  "checkin": "", 
+  "city": "", 
+  "region": "", 
+  "poi_activity_from": "", 
+  "poi_activity_to": "", 
+  "path_number": "", 
+  "information": "", 
+  "shop_enum": "", 
+  "path_difficulty": "", 
+  "info_equipment": "", 
+  "type": "",
+  "user_id": ""
+}
+```
 
 **DELETE** /myda_data_layer/search/{id}/
 
-Response:
+Response: **204**
 
-> 204 
+Response: **404**
 
-> 404 `{
+```json
+{
   "detail": "Not found."
-}`
+}
+```
 
 **GET** /myda_data_layer/address/
 
 GET parameters:
-* Street
-* City
-* Number
-* Province
 
-Response: 200
+```json
+{
+  "street": "",
+  "number": "", 
+  "city": "", 
+  "province": ""
+}
+```
 
-> Array of: `{'id': int, 'city': string, 'street': string, 'number': string, 'province': string
-  }`
+Response: **200**
+
+Array of: 
+
+```json
+{
+  "id": 0,
+  "street": "",
+  "number": "", 
+  "city": "", 
+  "province": ""
+}
+```
 
 **GET** /myda_data_layer/result/{id}/
 
-Response: 200
+Response: **200**
 
-> `{'id': int, 'city': string, 'street': string, 'number': string, 'province': string
-  }`
+```json
+{
+  "id": 0,
+  "street": "",
+  "number": "", 
+  "city": "", 
+  "province": ""
+}
+```
 
 **POST** /myda_data_layer/address/
 
-Body request: `{'city': string, 'street': string, 'number': string, 'province': string}`
+Body request: 
+
+```json
+{
+  "street": "",
+  "number": "", 
+  "city": "", 
+  "province": ""
+}
+```
 
 Response: 201
 
-> `{'id': int, 'city': string, 'street': string, 'number': string, 'province': string
-  }`
+```json
+{
+  "id": 0,
+  "street": "",
+  "number": "", 
+  "city": "", 
+  "province": ""
+}
+```
 
 **DELETE** /myda_data_layer/address/{id}/
 
-Response:
+Response: **204**
 
-> 204 
+Response: **404**
 
-> 404 `{
+```json
+{
   "detail": "Not found."
-}`
-
+}
+```
