@@ -47,7 +47,7 @@ Array of:
   "path_difficulty": "", 
   "shop_enum": "", 
   "type": "", 
-  "user_id", "",
+  "user_id": "",
   "address": 0
 }
 ```
@@ -143,7 +143,7 @@ Array of:
 
 ```json
 {
-  "id": 0
+  "id": 0,
   "subject": "", 
   "checkin": "", 
   "city": "", 
