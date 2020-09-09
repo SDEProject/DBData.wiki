@@ -23,7 +23,7 @@ GET parameters:
   "type": "",
   "user_id": "",  
 }
-
+```
 
 Response: **200**
 
